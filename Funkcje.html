@@ -1,0 +1,209 @@
+<!DOCTYPE html> 
+
+<html lang="pl"> 
+
+<head> 
+
+    <meta charset="UTF-8"> 
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+
+    <title>Funkcje</title> 
+
+</head> 
+
+<body> 
+
+    <h1>1. Prosta funkcja bez argumentów</h1> 
+
+    <script> 
+
+        function powitanie() { 
+
+            alert("Witaj w świecie JavaScript!"); 
+
+        } 
+
+        powitanie(); 
+
+    </script> 
+
+    <h1>2. Funkcja z argumentami</h1> 
+
+    <script> 
+
+        function powitanieImie(imie) { 
+
+            alert("Witaj, " + imie + "!"); 
+
+        } 
+
+        powitanieImie("Jan"); 
+
+    </script> 
+
+    <h1>3. Funkcja z wartością zwracaną</h1> 
+
+    <script> 
+
+        function suma(a, b) { 
+
+            return a + b; 
+
+        } 
+
+        let wynik = suma(5, 10); 
+
+        alert("Suma 5 i 10 to: " + wynik); 
+
+    </script> 
+
+    <h1>4. Funkcja anonimowa przypisana do zmiennej</h1> 
+
+    <script> 
+
+        let mnozenie = function(x, y) { 
+
+            return x * y; 
+
+        }; 
+
+        let produkt = mnozenie(4, 6); 
+
+        alert("Produkt 4 i 6 to: " + produkt); 
+
+    </script> 
+
+    <h1>5. Funkcja strzałkowa</h1> 
+
+    <script> 
+
+        let odejmowanie = (x, y) => x - y; 
+
+        let roznica = odejmowanie(10, 3); 
+
+        alert("Różnica 10 i 3 to: " + roznica); 
+
+    </script> 
+
+    <div id="wynik1">tutaj przykład 6</div> 
+
+    <h1>6. Funkcja modyfikująca zawartość elementu HTML</h1> 
+
+    <script> 
+
+        function zmienZawartosc(id, tekst) { 
+
+            document.getElementById(id).innerHTML = tekst; 
+
+        } 
+
+        zmienZawartosc("wynik1", "Zawartość została zmieniona przez funkcję!"); 
+
+    </script> 
+
+    <div id="wynik2">tutaj przykład 7</div> 
+
+    <h1>7. Funkcja z pętlą</h1> 
+
+    <script> 
+
+        function wypiszLiczby(id, n) { 
+
+            let tekst = ""; 
+
+            for (let i = 1; i <= n; i++) { 
+
+                tekst += i + " "; 
+
+            } 
+
+            document.getElementById(id).innerHTML = tekst; 
+
+        } 
+
+        wypiszLiczby("wynik2", 10); 
+
+    </script> 
+
+    <div id="wynik3">tutaj przykład 8</div> 
+
+    <h1>8. Funkcja rekurencyjna</h1> 
+
+    <script> 
+
+        function silnia(n) { 
+
+            if (n === 0) { 
+
+                return 1; 
+
+            } else { 
+
+                return n * silnia(n - 1); 
+
+            } 
+
+        } 
+
+        let wynikSilnia = silnia(5); 
+
+        document.getElementById("wynik3").innerHTML = "Silnia 5 to: " + wynikSilnia; 
+
+    </script> 
+
+    <h1>9. Funkcja z domyślnymi argumentami</h1> 
+
+    <script> 
+
+        function powitanieDomyslne(imie = "Gość") { 
+
+            alert("Witaj, " + imie + "!"); 
+
+        } 
+
+        powitanieDomyslne(); 
+
+        powitanieDomyslne("Anna"); 
+
+    </script> 
+
+    <h1>10. Funkcja sprawdzająca warunek</h1> 
+
+     
+
+<input type="number" id="wiek" placeholder="Podaj swój wiek"> 
+
+<button onclick="sprawdzWiek()">Sprawdź</button> 
+
+<p id="wynik4"></p> 
+
+ 
+ 
+
+<script> 
+
+function sprawdzWiek() { 
+
+    let wiek = document.getElementById("wiek").value; 
+
+ 
+ 
+
+    if (wiek >= 18) { 
+
+    document.getElementById("wynik4").innerText = "Jesteś pełnoletni."; 
+
+    } else { 
+
+    document.getElementById("wynik4").innerText = "Nie masz jeszcze 18 lat."; 
+
+    } 
+
+} 
+
+</script> 
+
+</body> 
+
+</html> 
